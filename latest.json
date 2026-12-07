@@ -1,0 +1,14 @@
+{
+  "commodity": "gold",
+  "currency": "BDT",
+  "unit": "gram",
+  "bhoriInGrams": 11.664,
+  "source": "https://www.bajus.org/gold-price",
+  "lastUpdate": "2026-12-07T18:07:43+06:00",
+  "latest": {
+    "k18": 14730,
+    "k21": 17145,
+    "k22": 17955,
+    "traditional": 12005
+  }
+}
